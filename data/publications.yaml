@@ -39,6 +39,7 @@
       year: 2026
       links:
         arXiv: https://arxiv.org/abs/2608.24400
+        doi: https://doi.org/10.1007/978-3-032-43964-2_14 
 
 - id: workshop
   title: International Workshops
