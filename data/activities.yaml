@@ -24,7 +24,7 @@
   items:
     - title: SMA seminar
       badge: Presentation
-      description: presented some owrks
+      description: presented some works
       details: "2026"
       liks:
         Slides: files/seminars/SMA/index.html
